@@ -1,2 +1,4 @@
-#  my-first-project_260401049
-My First Github repository
+# My First Project 
+## About 
+This is my first GitHub repository created in ICT Lab. 
+## Student Info - Name: Zaryab Akhtar - Program: BSIT - Date: December 7 2026
